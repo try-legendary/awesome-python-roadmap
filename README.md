@@ -6,6 +6,8 @@ Already know loops and classes? Start with the short puzzle below. Then follow t
 
 [Start at 1.1](01-foundations.md) · [Project briefs](PROJECTS.md) · [Practice quiz](quiz.py) · [Track progress](PROGRESS.md)
 
+**New to Python?** Follow the [five Foundations lectures](01-foundations.md), run the [auto-checked labs](foundations/LABS.md) and try the [two mocks and final exam](foundations/EXAMS.md).
+
 ## Where to start
 
 Stage | What you will learn | What you will build
